@@ -166,3 +166,10 @@ footer a:hover{text-decoration:underline}
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:6;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--card);box-shadow:0 -6px 20px #0003}
 .barra .btn{flex:1;min-height:50px;padding:0 12px}
 @media(max-width:760px){.barra{display:flex}}
+/* SEO: subtítulo de marca, zona y datos rápidos */
+.eyebrow{font-family:Montserrat,sans-serif;font-weight:800;color:#ff9ea2;text-transform:uppercase;letter-spacing:.08em;font-size:14px;margin:0 0 10px}
+.zona{background:var(--card)}
+.zonas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 30px}
+.zonas li{background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.datos{background:var(--bg);border-radius:16px;padding:24px;max-width:760px}
+.datos dl{margin:0}
