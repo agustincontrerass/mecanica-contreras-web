@@ -3,13 +3,12 @@
 {
   const $ = id => document.getElementById(id);
   const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const icono = '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 8a9 9 0 0 0-8 12L8 34a4 4 0 0 0 6 6l14-14a9 9 0 0 0 12-8l-6 2-4-4 2-6a9 9 0 0 0-2 0z"/></svg>';
   const pesos = n => (Math.round(n / 100) * 100).toLocaleString('es-AR', {style:'currency', currency:'ARS', maximumFractionDigits:0});
 
   $('servicio').innerHTML = SERVICIOS.map(s => `<option value="${s.id}">${esc(s.nombre)}</option>`).join('');
   $('tipos').innerHTML = TIPOS.map((t,i) => `<label><input type="radio" name="tipo" id="tipo-${t.id}" value="${t.id}"${i?'':' checked'}><span>${esc(t.nombre)}</span></label>`).join('');
-  $('servGrid').innerHTML = SERVICIOS.map(s => `<a href="#precio" data-s="${s.id}">${icono}<div><h3>${esc(s.nombre)}</h3><p>${esc(s.corto)}</p><em>${s.precio ? 'Desde ' + pesos(s.precio) : 'Ver precio y turno'}</em></div></a>`).join('');
-  $('footServ').innerHTML = SERVICIOS.map(s => `<li><a href="#precio" data-s="${s.id}">${esc(s.nombre)}</a></li>`).join('');
+  // precios de referencia en las tarjetas de servicios (si hay precio cargado en datos.js)
+  document.querySelectorAll('[data-precio]').forEach(e => { const s = SERVICIOS.find(x => x.id === e.dataset.precio); if (s && s.precio) e.textContent = 'Desde ' + pesos(s.precio); });
 
   const tipoSel = () => TIPOS.find(t => t.id === (document.querySelector('input[name=tipo]:checked')?.value)) || TIPOS[0];
   const servSel = () => SERVICIOS.find(s => s.id === $('servicio').value) || SERVICIOS[0];
