@@ -1,0 +1,5 @@
+Poné acá las fotos y el logo del taller:
+- logo.png  (logo nuevo, fondo transparente, unos 200 px de alto)
+- taller.jpg (foto del frente del taller, para cuando compartan el link en WhatsApp/Facebook)
+- Fotos de trabajos: nombres simples, sin espacios ni tildes (ej. service-hilux.jpg), máximo ~300 KB cada una.
+Este archivo se puede borrar cuando estén las fotos.
