@@ -179,3 +179,9 @@ footer .ig small{font-weight:400;color:#cfd9e6}
 .ig-icono{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%);transition:transform .15s}
 .ig-icono svg{width:28px;height:28px}
 footer .ig:hover .ig-icono{transform:scale(1.06)}
+/* Galería de trabajos (fotos de Instagram) */
+.galeria{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.galeria figure{margin:0;border-radius:14px;overflow:hidden;background:var(--card);position:relative}
+.galeria img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;color:#fff;font-weight:700;font-size:14px;background:linear-gradient(transparent,#000a)}
+@media(max-width:900px){.galeria{grid-template-columns:repeat(2,minmax(0,1fr))}}
