@@ -185,3 +185,7 @@ footer .ig:hover .ig-icono{transform:scale(1.06)}
 .galeria img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
 .galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;color:#fff;font-weight:700;font-size:14px;background:linear-gradient(transparent,#000a)}
 @media(max-width:900px){.galeria{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Cabecera: que no se corte con 7 secciones */
+.logo,header .btn{white-space:nowrap}
+@media(max-width:1360px){nav a{padding:10px 8px;font-size:14px}header .wrap{gap:12px}}
+@media(max-width:1180px){.tel{display:none}}
