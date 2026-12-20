@@ -173,3 +173,9 @@ footer a:hover{text-decoration:underline}
 .zonas li{background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
 .datos{background:var(--bg);border-radius:16px;padding:24px;max-width:760px}
 .datos dl{margin:0}
+/* Instagram en el pie */
+footer .ig{display:inline-flex;align-items:center;gap:12px;margin-top:16px;color:#fff;font-weight:700;line-height:1.25}
+footer .ig small{font-weight:400;color:#cfd9e6}
+.ig-icono{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%);transition:transform .15s}
+.ig-icono svg{width:28px;height:28px}
+footer .ig:hover .ig-icono{transform:scale(1.06)}
