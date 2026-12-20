@@ -1,0 +1,168 @@
+/* Estilos de Mecánica Contreras. Colores de marca: azul #1F3A5F, rojo #D7262E */
+:root{color-scheme:light dark;
+--bg:light-dark(#F7F7F5,#0e1a2b);--ink:light-dark(#14212f,#e9eef4);--soft:light-dark(#4b5868,#a9b6c6);
+--azul:#1F3A5F;--azul2:#152a45;--rojo:#D7262E;--rojo2:light-dark(#b81e25,#ff6a6f);--bosque:#2F4F3A;
+--card:light-dark(#ffffff,#172a42);--line:light-dark(#d9dee5,#28405e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.btn,.logo{font-family:Montserrat,system-ui,sans-serif}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(28px,4.2vw,44px)}
+h3{font-size:19px;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:10px;font-weight:800;text-decoration:none;background:var(--rojo);color:#fff;border:0;font-size:16px;cursor:pointer}
+.btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.wa{background:#1f9d55}
+.btn svg{width:20px;height:20px;flex:none}
+:focus-visible{outline:3px solid #ff9ea2;outline-offset:2px}
+.falta{background:#fff1b8;color:#5a4500;padding:0 6px;border-radius:4px;font-size:.88em;font-weight:600;white-space:nowrap}
+section{padding:72px 0}
+.intro{max-width:44em;color:var(--soft);font-size:18px;margin-bottom:34px}
+
+/* aviso */
+.aviso{background:var(--rojo);color:#fff;text-align:center;font-size:15px;padding:9px 16px}
+.aviso b{font-family:Montserrat,sans-serif}
+
+/* barra */
+header{position:sticky;top:0;z-index:5;background:var(--azul2);color:#fff}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;text-decoration:none;margin-right:auto}
+.logo svg,.logo img{width:38px;height:42px;object-fit:contain}
+nav{display:flex;gap:2px}
+nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px;white-space:nowrap}
+nav a:hover{background:#ffffff1f}
+.tel{font-weight:700;text-decoration:none;white-space:nowrap}
+@media(max-width:980px){nav{display:none}}
+@media(max-width:620px){.tel,header .btn{display:none}}
+
+/* portada */
+.hero{background:var(--azul);color:#fff;padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:center;padding-top:46px;padding-bottom:46px}
+.hero h1{font-size:clamp(36px,5.4vw,58px);margin-bottom:.35em}
+.hero .lead{font-size:clamp(18px,2vw,21px);color:#d6e1ee;max-width:32em;margin-bottom:26px}
+.hero .acc{display:flex;flex-wrap:wrap;gap:12px}
+.ilus{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px #0006}
+.ilus svg{display:block;width:100%;height:auto}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:30px}}
+
+/* sellos */
+.sellos{background:var(--azul2);color:#fff}
+.sellos .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-top:22px;padding-bottom:22px}
+.sellos div{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.3}
+.sellos svg{width:34px;height:34px;flex:none;color:#ff7a7f}
+.sellos b{display:block;font-family:Montserrat,sans-serif;font-size:16px}
+@media(max-width:900px){.sellos .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.sellos .wrap{grid-template-columns:1fr}}
+
+/* beneficios */
+.benef{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0}
+.benef li{border-top:4px solid var(--rojo);padding-top:16px}
+.benef b{display:block;font-family:Montserrat,sans-serif;font-size:18px;margin-bottom:6px;line-height:1.2}
+.benef span{color:var(--soft);font-size:16px}
+@media(max-width:900px){.benef{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.benef{grid-template-columns:1fr}}
+
+/* cotizador */
+.cotiz{background:var(--azul);color:#fff}
+.cotiz .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:44px;align-items:start}
+.cotiz .intro{color:#d6e1ee}
+.cotiz ol{color:#d6e1ee;padding-left:20px;margin:0}
+.cotiz ol li{margin-bottom:8px}
+.panel{background:var(--card);color:var(--ink);border-radius:18px;padding:26px;box-shadow:0 20px 50px #0005}
+.paso{border:0;margin:0 0 22px;padding:0}
+.paso legend{font-family:Montserrat,sans-serif;font-weight:800;font-size:17px;margin-bottom:12px;padding:0;display:flex;gap:10px;align-items:center}
+.paso legend i{font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-size:14px;flex:none}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:560px){.grid2,.grid3{grid-template-columns:1fr}.panel{padding:18px}}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px/1.4 "Open Sans",sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:11px 12px;min-height:48px;width:100%}
+textarea{min-height:88px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:block;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);font-weight:600;font-size:15px}
+.chips input:checked+span{background:var(--azul);border-color:var(--azul);color:#fff}
+.chips input:focus-visible+span{outline:3px solid #ff9ea2;outline-offset:2px}
+.precio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:var(--bg);border-radius:12px;padding:16px;margin:4px 0 22px}
+.precio small{display:block;color:var(--soft);font-size:13px;font-weight:600}
+.precio strong{font-family:Montserrat,sans-serif;font-size:clamp(22px,3vw,30px);line-height:1.1}
+.precio p{grid-column:1/-1;margin:0;font-size:14px;color:var(--soft)}
+.panel .btn{width:100%}
+#salida{display:none;margin-top:14px;background:var(--bg);border-radius:10px;padding:14px;font-size:15px;white-space:pre-wrap}
+
+/* tarjetas */
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.cards article{background:var(--card);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.cards .pic{height:120px;display:grid;place-items:center;background:var(--azul);color:#fff}
+.cards .pic svg{width:56px;height:56px}
+.cards article:nth-child(2) .pic{background:var(--bosque)}
+.cards article:nth-child(3) .pic{background:var(--rojo)}
+.cards article:nth-child(4) .pic{background:#5d8fa3}
+.cards div{padding:20px}
+.cards p{color:var(--soft);font-size:16px;margin:0}
+@media(max-width:980px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+
+/* servicios */
+.servicios{background:var(--card)}
+.serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.serv a{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start;background:var(--bg);border-radius:14px;padding:20px;text-decoration:none;border:2px solid transparent}
+.serv a:hover{border-color:var(--rojo)}
+.serv svg{width:44px;height:44px;color:var(--rojo2)}
+.serv h3{margin:0 0 4px}
+.serv p{color:var(--soft);font-size:15px;margin:0}
+.serv em{display:block;font-style:normal;color:var(--rojo2);font-weight:700;font-size:14px;margin-top:8px}
+@media(max-width:900px){.serv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.serv{grid-template-columns:1fr}}
+
+/* pasos */
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0;counter-reset:p}
+.pasos li{background:var(--card);border-radius:16px;padding:26px}
+.pasos li::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--rojo);color:#fff;font:800 22px Montserrat,sans-serif;margin-bottom:16px}
+.pasos p{color:var(--soft);font-size:16px;margin:0}
+@media(max-width:760px){.pasos{grid-template-columns:1fr}}
+
+/* reseñas */
+.resenas{background:var(--azul2);color:#fff;text-align:center}
+.resenas .estrellas{font-size:40px;letter-spacing:6px;color:#ffc94d;line-height:1}
+.resenas p{color:#d6e1ee;max-width:38em;margin:16px auto 24px}
+
+/* ubicación */
+.ubic .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px;align-items:center}
+.mapa{border-radius:18px;overflow:hidden}
+.mapa svg{display:block;width:100%;height:auto}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0 0 26px}
+dt{font-weight:700}
+dd{margin:0;color:var(--soft)}
+@media(max-width:860px){.ubic .wrap{grid-template-columns:1fr}}
+
+/* preguntas */
+.faq{max-width:860px}
+details{border-bottom:2px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:14px 0;min-height:44px}
+details p{color:var(--soft)}
+
+/* cierre */
+.cierre{background:var(--rojo);color:#fff;text-align:center;padding:60px 0}
+.cierre h2{margin-bottom:20px}
+.cierre .btn{background:#fff;color:var(--rojo)}
+
+footer{background:var(--azul2);color:#cfd9e6;padding:44px 0 110px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+footer b{color:#fff;font-family:Montserrat,sans-serif;display:block;margin-bottom:8px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+@media(min-width:761px){footer{padding-bottom:44px}}
+
+/* barra fija inferior (móvil) */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:6;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--card);box-shadow:0 -6px 20px #0003}
+.barra .btn{flex:1;min-height:50px;padding:0 12px}
+@media(max-width:760px){.barra{display:flex}}
