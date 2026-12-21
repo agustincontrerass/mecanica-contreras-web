@@ -191,3 +191,6 @@ footer .ig:hover .ig-icono{transform:scale(1.06)}
 @media(max-width:1180px){.tel{display:none}}
 /* Portada con foto real del taller */
 .ilus img{display:block;width:100%;height:auto;aspect-ratio:640/440;object-fit:cover;object-position:50% 62%}
+/* Franja superior discreta */
+.aviso{background:#0f1f33;color:#b9c6d6;font-size:14px;padding:7px 16px;border-bottom:1px solid #ffffff14}
+.aviso b{color:#fff}
