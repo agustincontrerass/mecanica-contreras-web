@@ -189,3 +189,5 @@ footer .ig:hover .ig-icono{transform:scale(1.06)}
 .logo,header .btn{white-space:nowrap}
 @media(max-width:1360px){nav a{padding:10px 8px;font-size:14px}header .wrap{gap:12px}}
 @media(max-width:1180px){.tel{display:none}}
+/* Portada con foto real del taller */
+.ilus img{display:block;width:100%;height:auto;aspect-ratio:640/440;object-fit:cover;object-position:50% 62%}
